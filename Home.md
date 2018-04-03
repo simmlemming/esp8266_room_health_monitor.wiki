@@ -1,0 +1,1 @@
+![notes](http://simmlemming.github.io/readme_img/esp8266_room_health_monitor/notes.jpg)
